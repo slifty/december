@@ -36,6 +36,7 @@ One way to do an [activity](#activity) that can be done more than one way, such 
 
 - `name`: What do we call this version of the activity?
 - `description`: What makes this version different?
+- `category`: What type of activity is it when we do it this way? A [category](#category).
 - `location`: Where do we have to go to do it this way? A [location](#location).
 - `estimatedCostDollars`: How much does doing it this way set us back?
 - `estimatedMemberCostDollars`: How much does doing it this way set us back if we're members?
@@ -70,6 +71,7 @@ What it takes to get to the activity.
 - `indoor`: We have to drive somewhere, but we don't need to bundle up.
 - `outdoor`: Bundle up for the cold.
 - `movie`: Popcorn and a screen.
+- `varied`: It depends on which [variant](#variant) we pick.
 
 ## [Activity Type](../src/lib/schemas/activity-type.ts)
 
