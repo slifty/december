@@ -1,0 +1,33 @@
+{
+	"title": "Christmas Eve service",
+	"category": "indoor",
+	"type": "narrowly-scheduled",
+	"date": "12-24",
+	"location": {
+		"name": "Unitarian Society of Germantown",
+		"address": "6511 Lincoln Dr, Philadelphia, PA 19119",
+		"url": "https://www.usguu.org"
+	},
+	"durationMinutes": 60,
+	"estimatedCostDollars": 0,
+	"participants": [
+		"duey-schultzes",
+		"webb-dueys",
+		"schultzes",
+		"duey-darraghs"
+	],
+	"variants": [
+		{
+			"name": "Family service",
+			"description": "Usually in the afternoon, and includes a no-rehearsal pageant.",
+			"timesOfDay": ["afternoon"]
+		},
+		{
+			"name": "Traditional service",
+			"description": "In the evening, and includes a candlelight Silent Night.",
+			"timesOfDay": ["evening"]
+		}
+	],
+	"traditionLevel": 3,
+	"phases": ["the-season"]
+}
