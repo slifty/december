@@ -77,6 +77,16 @@ describe("activitySchema", () => {
 		).toBe(true);
 	});
 
+	it("accepts a variant with its own sweet spot", () => {
+		const sweetSpot = { relativeTo: "01-01", fromDays: -3, toDays: 2 };
+		const activity = activitySchema.parse({
+			...validActivity,
+			variants: [{ name: "TEST variant", sweetSpot }],
+		});
+		expect(activity.sweetSpot).toEqual(validActivity.sweetSpot);
+		expect(activity.variants[0]?.sweetSpot).toEqual(sweetSpot);
+	});
+
 	it("accepts times of day on an activity and its variants", () => {
 		expect(
 			activitySchema.safeParse({
@@ -108,6 +118,17 @@ describe("activitySchema", () => {
 		[
 			"a sweet spot relative to a date that doesn't exist",
 			{ sweetSpot: { relativeTo: "13-01", fromDays: -7, toDays: -1 } },
+		],
+		[
+			"a variant with a sweet spot that ends before it starts",
+			{
+				variants: [
+					{
+						name: "TEST variant",
+						sweetSpot: { relativeTo: "12-25", fromDays: -7, toDays: -10 },
+					},
+				],
+			},
 		],
 		["an unknown time of day", { timesOfDay: ["TEST-time"] }],
 		["an empty list of times of day", { timesOfDay: [] }],
