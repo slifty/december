@@ -1,0 +1,25 @@
+{
+	"title": "Family smorgasbord",
+	"category": "indoor",
+	"durationMinutes": 240,
+	"estimatedCostDollars": 0,
+	"participants": ["duey-schultzes", "darraghs", "webb-dueys"],
+	"advanceSteps": [
+		{ "title": "Buy ingredients for rice pudding", "daysBefore": 2 },
+		{ "title": "Make rice pudding", "daysBefore": 1 }
+	],
+	"checklist": [
+		"Rice pudding",
+		"Janssons frestelse",
+		"Janssons frestelse (utan ansjovis)",
+		"Inlagd sill",
+		"Swedish meatballs",
+		"Lingonberry sauce",
+		"Korv",
+		"Head cheese",
+		"Västerbottensost and knäckebröd"
+	],
+	"traditionLevel": 5,
+	"phases": ["growing-anticipation"],
+	"sweetSpot": { "relativeTo": "12-25", "fromDays": -10, "toDays": -7 }
+}
