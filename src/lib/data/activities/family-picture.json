@@ -1,0 +1,35 @@
+{
+	"title": "Family picture",
+	"category": "varied",
+	"estimatedCostDollars": 0,
+	"participants": ["duey-schultzes"],
+	"advanceSteps": [
+		{ "title": "Coordinate outfits", "daysBefore": 5 },
+		{ "title": "Get haircuts", "daysBefore": 3 },
+		{ "title": "Ensure proper grooming overall", "daysBefore": 0 }
+	],
+	"variants": [
+		{
+			"name": "Peak fall",
+			"category": "outdoor",
+			"sweetSpot": { "relativeTo": "10-01", "fromDays": 0, "toDays": 30 }
+		},
+		{
+			"name": "Outside in the cold",
+			"category": "outdoor",
+			"sweetSpot": { "relativeTo": "12-25", "fromDays": -33, "toDays": -18 }
+		},
+		{
+			"name": "Cozy inside",
+			"category": "home",
+			"sweetSpot": { "relativeTo": "12-25", "fromDays": -40, "toDays": -15 }
+		},
+		{
+			"name": "Better late than never",
+			"category": "home",
+			"sweetSpot": { "relativeTo": "12-25", "fromDays": -9, "toDays": 16 }
+		}
+	],
+	"traditionLevel": 5,
+	"phases": ["preparation", "growing-anticipation", "the-season", "new-year"]
+}
