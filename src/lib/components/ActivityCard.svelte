@@ -16,6 +16,7 @@
 	import { PHASES } from "../schemas/phase.ts";
 	import type { ResolvedPathname } from "$app/types";
 	import type { Activity } from "../schemas/activity.ts";
+	import type { Category } from "../schemas/category.ts";
 	import type { Location } from "../schemas/location.ts";
 	import type { SweetSpot } from "../schemas/sweet-spot.ts";
 	import type { TimeOfDay } from "../schemas/time-of-day.ts";
@@ -72,6 +73,11 @@
 
 <svelte:window onhashchange={openIfLinked} />
 
+{#snippet categoryDetails(category: Category)}
+	<dt>Category</dt>
+	<dd>{formatLabel(category)}</dd>
+{/snippet}
+
 {#snippet locationDetails(place: Location)}
 	<dt>Location</dt>
 	<dd>
@@ -125,8 +131,7 @@
 		<section class="group">
 			<h3>About</h3>
 			<dl>
-				<dt>Category</dt>
-				<dd>{formatLabel(activity.category)}</dd>
+				{@render categoryDetails(activity.category)}
 				<dt>Type</dt>
 				<dd>{formatLabel(activity.type)}</dd>
 				<dt>Participants</dt>
@@ -200,8 +205,11 @@
 							{#if variant.description !== undefined}
 								<p>{variant.description}</p>
 							{/if}
-							{#if variant.location !== undefined || variant.sweetSpot !== undefined || variant.timesOfDay !== undefined || hasCost(variant)}
+							{#if variant.category !== undefined || variant.location !== undefined || variant.sweetSpot !== undefined || variant.timesOfDay !== undefined || hasCost(variant)}
 								<dl>
+									{#if variant.category !== undefined}
+										{@render categoryDetails(variant.category)}
+									{/if}
 									{#if variant.location !== undefined}
 										{@render locationDetails(variant.location)}
 									{/if}

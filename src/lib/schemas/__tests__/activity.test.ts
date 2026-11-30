@@ -70,6 +70,16 @@ describe("activitySchema", () => {
 		).toBe(true);
 	});
 
+	it("accepts a variant with its own category", () => {
+		const activity = activitySchema.parse({
+			...validActivity,
+			category: "varied",
+			variants: [{ name: "TEST variant", category: "home" }],
+		});
+		expect(activity.category).toBe("varied");
+		expect(activity.variants[0]?.category).toBe("home");
+	});
+
 	it("accepts a variant with its own sweet spot", () => {
 		const sweetSpot = { relativeTo: "01-01", fromDays: -3, toDays: 2 };
 		const activity = activitySchema.parse({
@@ -98,6 +108,10 @@ describe("activitySchema", () => {
 
 	it.each([
 		["an unknown category", { category: "TEST-category" }],
+		[
+			"a variant with an unknown category",
+			{ variants: [{ name: "TEST variant", category: "TEST-category" }] },
+		],
 		["an unknown type", { type: "TEST-type" }],
 		["an unknown phase", { phases: ["TEST-phase"] }],
 		["an unknown participant", { participants: ["TEST-participant"] }],
