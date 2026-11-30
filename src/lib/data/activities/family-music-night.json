@@ -1,0 +1,26 @@
+{
+	"title": "Family music night / caroling night",
+	"description": "Get together and play festive music with our various instrumental skills. Wow. So talented.",
+	"category": "indoor",
+	"durationMinutes": 120,
+	"participants": ["webb-dueys", "duey-schultzes", "schultzes"],
+	"checklist": [
+		"Corin on guitar",
+		"Dan on electric bass",
+		"Emmie on piano",
+		"Grammy on piano",
+		"Grampa on bass",
+		"Grampy on flute",
+		"Ida on guitar",
+		"Katie on vocals",
+		"Lyla on violin",
+		"Nana on piano",
+		"Orla on maracas",
+		"Paul on flute",
+		"Umama on interpretive dance"
+	],
+	"traditionLevel": 4,
+	"phases": ["growing-anticipation", "the-season"],
+	"sweetSpot": { "relativeTo": "12-25", "fromDays": -10, "toDays": -1 },
+	"timesOfDay": ["afternoon", "evening"]
+}
