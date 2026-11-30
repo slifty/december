@@ -20,22 +20,15 @@ describe("activitySchema", () => {
 		expect(activity.checklist).toEqual([]);
 		expect(activity.variants).toEqual([]);
 		expect(activity.advanceSteps).toHaveLength(1);
-		expect(activity.narrowlyScheduled).toBe(false);
-		expect(activity.ongoing).toBe(false);
+		expect(activity.type).toBe("flexible");
 	});
 
-	it("accepts a narrowly scheduled activity", () => {
-		expect(
-			activitySchema.parse({ ...validActivity, narrowlyScheduled: true })
-				.narrowlyScheduled,
-		).toBe(true);
-	});
-
-	it("accepts an ongoing activity", () => {
-		expect(
-			activitySchema.parse({ ...validActivity, ongoing: true }).ongoing,
-		).toBe(true);
-	});
+	it.each(["flexible", "narrowly-scheduled", "ongoing", "ad-hoc"])(
+		"accepts the %s type",
+		(type) => {
+			expect(activitySchema.parse({ ...validActivity, type }).type).toBe(type);
+		},
+	);
 
 	it.each([
 		["entirely after the date", { fromDays: 1, toDays: 3 }],
@@ -105,6 +98,7 @@ describe("activitySchema", () => {
 
 	it.each([
 		["an unknown category", { category: "TEST-category" }],
+		["an unknown type", { type: "TEST-type" }],
 		["an unknown phase", { phases: ["TEST-phase"] }],
 		["an unknown participant", { participants: ["TEST-participant"] }],
 		["a tradition level above 5", { traditionLevel: 6 }],

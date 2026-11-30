@@ -127,6 +127,8 @@
 			<dl>
 				<dt>Category</dt>
 				<dd>{formatLabel(activity.category)}</dd>
+				<dt>Type</dt>
+				<dd>{formatLabel(activity.type)}</dd>
 				<dt>Participants</dt>
 				<dd>{activity.participants.map(formatName).join(", ")}</dd>
 				<dt>Tradition level</dt>
@@ -142,14 +144,6 @@
 				{/if}
 				{#if activity.sweetSpot !== undefined}
 					{@render sweetSpotDetails(activity.sweetSpot)}
-				{/if}
-				{#if activity.narrowlyScheduled}
-					<dt>Scheduling</dt>
-					<dd>Only on set dates</dd>
-				{/if}
-				{#if activity.ongoing}
-					<dt>Scheduling</dt>
-					<dd>Ongoing</dd>
 				{/if}
 				<dt>Phases</dt>
 				<dd>

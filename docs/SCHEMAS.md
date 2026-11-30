@@ -9,6 +9,7 @@ An `Activity` is something that someone wants to do. Here are the attributes tha
 - `title`: What would you shout up the stairs to let everybody know it's time to start the activity?
 - `description`: What exactly IS this activity, anyway? How would you describe it to someone?
 - `category`: What type of activity is this? How does it fit into an informational hierarchy when compared to other activities?
+- `type`: How does this activity fit into our schedule? An [activity type](#activity-type).
 - `date`: Does this activity fall on a specific day?
 - `location`: Where do we have to go to do this?
   - `name`: What do we call the place?
@@ -27,8 +28,6 @@ An `Activity` is something that someone wants to do. Here are the attributes tha
 - `traditionLevel`: How important is this activity, on a scale of 0 to 5, in terms of desired routine frequency over a person's life.
 - `phases`: In which phase(s) of `december` would it be acceptable to hold this activity?
 - `sweetSpot`: What's the ideal proximity to a particular date? A [sweet spot](#sweet-spot).
-- `narrowlyScheduled`: Does this only happen on a single day or weekend, rather than whenever we choose?
-- `ongoing`: Does this happen within a single day, or over time?
 - `timesOfDay`: When in the day can we do this? One or more [times of day](#time-of-day).
 
 ## [Variant](../src/lib/schemas/variant.ts)
@@ -71,6 +70,15 @@ What it takes to get to the activity.
 - `indoor`: We have to drive somewhere, but we don't need to bundle up.
 - `outdoor`: Bundle up for the cold.
 - `movie`: Popcorn and a screen.
+
+## [Activity Type](../src/lib/schemas/activity-type.ts)
+
+How an activity fits into our schedule.
+
+- `flexible`: We pick a day and do it.
+- `narrowly-scheduled`: It only happens on a single day or weekend, rather than whenever we choose.
+- `ongoing`: It happens over time, rather than within a single day.
+- `ad-hoc`: We don't schedule it, we just do it when the moment strikes.
 
 ## [Sweet Spot](../src/lib/schemas/sweet-spot.ts)
 

@@ -15,8 +15,7 @@ const makeActivity = (overrides: Partial<Activity>): Activity => ({
 	variants: [],
 	traditionLevel: 0,
 	phases: [],
-	narrowlyScheduled: false,
-	ongoing: false,
+	type: "flexible",
 	...overrides,
 });
 

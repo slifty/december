@@ -92,8 +92,8 @@ or changes purpose.
   the schemas; let the data name the dates that matter to it.
 - **Schemas are strict.** Unknown fields are errors, which keeps state and
   stray personal details out of the data.
-- **Fixed vocabularies live in code.** Phases, categories, and participants
-  are `z.enum` schemas, not data files.
+- **Fixed vocabularies live in code.** Phases, categories, activity types, and
+  participants are `z.enum` schemas, not data files.
 - **Participants are who takes part**, never who is responsible.
 
 ## After Making Changes
