@@ -26,10 +26,7 @@ An `Activity` is something that someone wants to do. Here are the attributes tha
 - `variants`: What are the different ways we could do this? Each one is a [variant](#variant).
 - `traditionLevel`: How important is this activity, on a scale of 0 to 5, in terms of desired routine frequency over a person's life.
 - `phases`: In which phase(s) of `december` would it be acceptable to hold this activity?
-- `sweetSpot`: What's the ideal proximity to a particular date?
-  - `relativeTo`: The date that defines the sweet spot range.
-  - `fromDays`: The earliest day, relative to the central date, that it would still be OK to do this activity.
-  - `toDays`: The latest day, relative to the central date, that it would still be OK to do this activity.
+- `sweetSpot`: What's the ideal proximity to a particular date? A [sweet spot](#sweet-spot).
 - `narrowlyScheduled`: Does this only happen on a single day or weekend, rather than whenever we choose?
 - `ongoing`: Does this happen within a single day, or over time?
 - `timesOfDay`: When in the day can we do this? One or more [times of day](#time-of-day).
@@ -43,6 +40,7 @@ One way to do an [activity](#activity) that can be done more than one way, such 
 - `location`: Where do we have to go to do it this way? A [location](#location).
 - `estimatedCostDollars`: How much does doing it this way set us back?
 - `estimatedMemberCostDollars`: How much does doing it this way set us back if we're members?
+- `sweetSpot`: What's the ideal proximity to a particular date when we do it this way? A [sweet spot](#sweet-spot).
 - `timesOfDay`: When in the day can we do it this way? One or more [times of day](#time-of-day).
 
 ## [Shopping Location](../src/lib/schemas/shopping-location.ts)
@@ -73,6 +71,14 @@ What it takes to get to the activity.
 - `indoor`: We have to drive somewhere, but we don't need to bundle up.
 - `outdoor`: Bundle up for the cold.
 - `movie`: Popcorn and a screen.
+
+## [Sweet Spot](../src/lib/schemas/sweet-spot.ts)
+
+The ideal stretch of days, around a particular date, for an activity or a variant.
+
+- `relativeTo`: The date that defines the sweet spot range.
+- `fromDays`: The earliest day, relative to the central date, that it would still be OK to do this activity.
+- `toDays`: The latest day, relative to the central date, that it would still be OK to do this activity.
 
 ## [Time of Day](../src/lib/schemas/time-of-day.ts)
 

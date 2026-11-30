@@ -4,6 +4,7 @@ import { categorySchema } from "./category.ts";
 import { locationSchema } from "./location.ts";
 import { participantSchema } from "./participant.ts";
 import { phaseIdSchema } from "./phase.ts";
+import { sweetSpotSchema } from "./sweet-spot.ts";
 import { timeOfDaySchema } from "./time-of-day.ts";
 import { variantSchema } from "./variant.ts";
 
@@ -33,16 +34,7 @@ export const activitySchema = z.strictObject({
 	variants: z.array(variantSchema).default([]),
 	traditionLevel: z.int().min(MIN_TRADITION_LEVEL).max(MAX_TRADITION_LEVEL),
 	phases: z.array(phaseIdSchema),
-	sweetSpot: z
-		.strictObject({
-			relativeTo: monthDaySchema,
-			fromDays: z.int(),
-			toDays: z.int(),
-		})
-		.refine((sweetSpot) => sweetSpot.fromDays <= sweetSpot.toDays, {
-			message: "fromDays must not be after toDays",
-		})
-		.optional(),
+	sweetSpot: sweetSpotSchema.optional(),
 	narrowlyScheduled: z.boolean().default(false),
 	ongoing: z.boolean().default(false),
 	timesOfDay: z.array(timeOfDaySchema).min(1).optional(),

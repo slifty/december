@@ -17,6 +17,7 @@
 	import type { ResolvedPathname } from "$app/types";
 	import type { Activity } from "../schemas/activity.ts";
 	import type { Location } from "../schemas/location.ts";
+	import type { SweetSpot } from "../schemas/sweet-spot.ts";
 	import type { TimeOfDay } from "../schemas/time-of-day.ts";
 	import type { Variant } from "../schemas/variant.ts";
 	import { goto } from "$app/navigation";
@@ -96,6 +97,15 @@
 	{/if}
 {/snippet}
 
+{#snippet sweetSpotDetails(sweetSpot: SweetSpot)}
+	<dt>Sweet spot</dt>
+	<dd>
+		{capitalize(describeOffset(sweetSpot.fromDays))} to
+		{describeOffset(sweetSpot.toDays)}
+		{formatMonthDay(sweetSpot.relativeTo)}
+	</dd>
+{/snippet}
+
 {#snippet timesOfDayDetails(timesOfDay: TimeOfDay[])}
 	<dt>Time of day</dt>
 	<dd>{timesOfDay.map(formatLabel).join(", ")}</dd>
@@ -131,12 +141,7 @@
 					<dd>{formatMonthDay(activity.date)}</dd>
 				{/if}
 				{#if activity.sweetSpot !== undefined}
-					<dt>Sweet spot</dt>
-					<dd>
-						{capitalize(describeOffset(activity.sweetSpot.fromDays))} to
-						{describeOffset(activity.sweetSpot.toDays)}
-						{formatMonthDay(activity.sweetSpot.relativeTo)}
-					</dd>
+					{@render sweetSpotDetails(activity.sweetSpot)}
 				{/if}
 				{#if activity.narrowlyScheduled}
 					<dt>Scheduling</dt>
@@ -201,10 +206,13 @@
 							{#if variant.description !== undefined}
 								<p>{variant.description}</p>
 							{/if}
-							{#if variant.location !== undefined || variant.timesOfDay !== undefined || hasCost(variant)}
+							{#if variant.location !== undefined || variant.sweetSpot !== undefined || variant.timesOfDay !== undefined || hasCost(variant)}
 								<dl>
 									{#if variant.location !== undefined}
 										{@render locationDetails(variant.location)}
+									{/if}
+									{#if variant.sweetSpot !== undefined}
+										{@render sweetSpotDetails(variant.sweetSpot)}
 									{/if}
 									{#if variant.timesOfDay !== undefined}
 										{@render timesOfDayDetails(variant.timesOfDay)}
