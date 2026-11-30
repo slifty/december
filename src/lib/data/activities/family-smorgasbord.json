@@ -3,7 +3,7 @@
 	"category": "indoor",
 	"durationMinutes": 240,
 	"estimatedCostDollars": 0,
-	"participants": ["duey-schultzes", "darraghs", "webb-dueys"],
+	"participants": ["duey-schultzes", "duey-darraghs", "webb-dueys"],
 	"advanceSteps": [
 		{ "title": "Buy ingredients for rice pudding", "daysBefore": 2 },
 		{ "title": "Make rice pudding", "daysBefore": 1 }
