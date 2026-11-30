@@ -5,7 +5,7 @@ export const participantSchema = z.enum([
 	"webb-dueys",
 	"webbs",
 	"schultzes",
-	"darraghs",
+	"duey-darraghs",
 ]);
 
 export type Participant = z.infer<typeof participantSchema>;
