@@ -1,0 +1,15 @@
+{
+	"title": "Christmas Eve at Holly's",
+	"description": "A Christmas Eve gathering with food and drinks.",
+	"category": "indoor",
+	"type": "narrowly-scheduled",
+	"date": "12-24",
+	"location": { "name": "Holly's house" },
+	"participants": ["duey-schultzes", "webbs", "webb-dueys"],
+	"advanceSteps": [
+		{ "title": "Figure out what to bring", "daysBefore": 3 },
+		{ "title": "Prepare what we're bringing", "daysBefore": 1 }
+	],
+	"traditionLevel": 3,
+	"phases": ["the-season"]
+}
