@@ -1,0 +1,17 @@
+{
+	"title": "Christmas PJs",
+	"description": "Nobody will be able to tell us apart thanks to our PERFECTLY MATCHING PAJAMAS",
+	"category": "home",
+	"type": "narrowly-scheduled",
+	"date": "12-24",
+	"estimatedCostDollars": 250,
+	"participants": ["duey-schultzes"],
+	"advanceSteps": [
+		{ "title": "Order matching pajamas", "daysBefore": 30 },
+		{ "title": "Wash the pajamas", "daysBefore": 1 },
+		{ "title": "Give the pajamas", "daysBefore": 0 },
+		{ "title": "Wear the pajamas", "daysBefore": 0 }
+	],
+	"traditionLevel": 4,
+	"phases": ["the-season"]
+}
