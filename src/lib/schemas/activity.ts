@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { monthDaySchema } from "../dates.ts";
+import { activityTypeSchema } from "./activity-type.ts";
 import { categorySchema } from "./category.ts";
 import { locationSchema } from "./location.ts";
 import { participantSchema } from "./participant.ts";
@@ -15,6 +16,7 @@ export const activitySchema = z.strictObject({
 	title: z.string().min(1),
 	description: z.string().min(1).optional(),
 	category: categorySchema,
+	type: activityTypeSchema.default("flexible"),
 	date: monthDaySchema.optional(),
 	location: locationSchema.optional(),
 	durationMinutes: z.int().positive().optional(),
@@ -35,8 +37,6 @@ export const activitySchema = z.strictObject({
 	traditionLevel: z.int().min(MIN_TRADITION_LEVEL).max(MAX_TRADITION_LEVEL),
 	phases: z.array(phaseIdSchema),
 	sweetSpot: sweetSpotSchema.optional(),
-	narrowlyScheduled: z.boolean().default(false),
-	ongoing: z.boolean().default(false),
 	timesOfDay: z.array(timeOfDaySchema).min(1).optional(),
 });
 

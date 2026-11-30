@@ -2,6 +2,7 @@
 	"title": "Visiting the Swedish Christmas market",
 	"description": "Visit the American Swedish Historical Museum's Lucia & Christmas Market.",
 	"category": "indoor",
+	"type": "narrowly-scheduled",
 	"location": {
 		"name": "American Swedish Historical Museum",
 		"address": "1900 Pattison Ave, Philadelphia, PA 19145",
@@ -26,6 +27,5 @@
 	],
 	"traditionLevel": 3,
 	"phases": ["growing-anticipation"],
-	"sweetSpot": { "relativeTo": "12-25", "fromDays": -24, "toDays": -18 },
-	"narrowlyScheduled": true
+	"sweetSpot": { "relativeTo": "12-25", "fromDays": -24, "toDays": -18 }
 }

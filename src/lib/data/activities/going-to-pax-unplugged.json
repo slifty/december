@@ -2,6 +2,7 @@
 	"title": "Going to PAX Unplugged",
 	"description": "Attend PAX Unplugged, Penny Arcade's three-day tabletop gaming convention.",
 	"category": "indoor",
+	"type": "narrowly-scheduled",
 	"location": {
 		"name": "Pennsylvania Convention Center",
 		"address": "1101 Arch St, Philadelphia, PA 19107",
@@ -33,6 +34,5 @@
 	"traditionLevel": 3,
 	"phases": ["preparation", "growing-anticipation"],
 	"sweetSpot": { "relativeTo": "12-25", "fromDays": -35, "toDays": -17 },
-	"narrowlyScheduled": true,
 	"timesOfDay": ["morning", "afternoon", "evening"]
 }
