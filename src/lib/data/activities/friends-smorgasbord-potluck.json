@@ -1,0 +1,20 @@
+{
+	"title": "Friends smorgasbord potluck",
+	"description": "We totally have friends, so we should invite them over to celebrate! That's what people who definitely, absolutely have friends do. Why are you looking at me like that?",
+	"category": "home",
+	"estimatedCostDollars": 0,
+	"participants": ["duey-schultzes"],
+	"advanceSteps": [
+		{ "title": "Make friends", "daysBefore": 90 },
+		{ "title": "Invite friends", "daysBefore": 30 },
+		{ "title": "Check RSVP list", "daysBefore": 14 },
+		{ "title": "Plan menu", "daysBefore": 14 },
+		{ "title": "Food shop", "daysBefore": 5 },
+		{ "title": "Prepare main foods", "daysBefore": 1 },
+		{ "title": "Clean house", "daysBefore": 1 },
+		{ "title": "Party prep", "daysBefore": 0 }
+	],
+	"traditionLevel": 0,
+	"phases": ["growing-anticipation", "the-season"],
+	"sweetSpot": { "relativeTo": "12-25", "fromDays": -15, "toDays": -4 }
+}
