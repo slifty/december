@@ -8,7 +8,7 @@ export const sweetSpotSchema = z
 		toDays: z.int(),
 	})
 	.refine((sweetSpot) => sweetSpot.fromDays <= sweetSpot.toDays, {
-		message: "fromDays must not be after toDays",
+		error: "fromDays must not be after toDays",
 	});
 
 export type SweetSpot = z.infer<typeof sweetSpotSchema>;

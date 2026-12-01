@@ -20,4 +20,4 @@ export const isRealMonthDay = (monthDay: string): boolean => {
 
 export const monthDaySchema = z
 	.string()
-	.refine(isRealMonthDay, { message: "Expected a real date as MM-DD" });
+	.refine(isRealMonthDay, { error: "Expected a real date as MM-DD" });
