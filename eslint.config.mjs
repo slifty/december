@@ -19,11 +19,6 @@ export default [
 		},
 	},
 	{
-		rules: {
-			"@typescript-eslint/no-deprecated": "off",
-		},
-	},
-	{
 		files: svelteFiles,
 		languageOptions: {
 			parserOptions: {
