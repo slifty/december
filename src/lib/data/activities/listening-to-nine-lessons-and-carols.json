@@ -1,0 +1,13 @@
+{
+	"title": "Listening to A Festival of Nine Lessons and Carols",
+	"category": "home",
+	"type": "narrowly-scheduled",
+	"date": "12-24",
+	"durationMinutes": 10,
+	"estimatedCostDollars": 0,
+	"participants": ["duey-schultzes"],
+	"advanceSteps": [{ "title": "Turn on NPR at 3pm GMT", "daysBefore": 0 }],
+	"traditionLevel": 5,
+	"phases": ["the-season"],
+	"timesOfDay": ["morning"]
+}
