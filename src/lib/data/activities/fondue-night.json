@@ -1,0 +1,25 @@
+{
+	"title": "Fondue night",
+	"category": "home",
+	"type": "narrowly-scheduled",
+	"date": "01-01",
+	"durationMinutes": 180,
+	"estimatedCostDollars": 0,
+	"participants": ["duey-schultzes"],
+	"advanceSteps": [
+		{ "title": "Buy 100 lbs of Swiss cheese", "daysBefore": 2 },
+		{ "title": "Buy 100 lbs of chocolate", "daysBefore": 2 },
+		{ "title": "Don't forget white wine", "daysBefore": 2 }
+	],
+	"checklist": [
+		"Chocolate fondue",
+		"Cheese fondue",
+		"Strawberries",
+		"Green apple slices",
+		"Baguette",
+		"Marshmallows"
+	],
+	"traditionLevel": 4,
+	"phases": ["new-year"],
+	"timesOfDay": ["evening"]
+}
