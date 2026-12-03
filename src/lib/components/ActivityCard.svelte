@@ -15,6 +15,7 @@
 	import { MAX_TRADITION_LEVEL } from "../schemas/activity.ts";
 	import { PHASES } from "../schemas/phase.ts";
 	import type { ResolvedPathname } from "$app/types";
+	import type { ListedActivity } from "../data/activities.ts";
 	import type { Activity } from "../schemas/activity.ts";
 	import type { Category } from "../schemas/category.ts";
 	import type { Location } from "../schemas/location.ts";
@@ -25,7 +26,15 @@
 	import { resolve } from "$app/paths";
 	import { page } from "$app/state";
 
-	const { id, activity }: { id: string; activity: Activity } = $props();
+	const {
+		id,
+		activity,
+		subActivities,
+	}: {
+		id: string;
+		activity: Activity;
+		subActivities: readonly ListedActivity[];
+	} = $props();
 
 	let open = $state(false);
 
@@ -225,6 +234,18 @@
 						</section>
 					{/each}
 				</div>
+			</section>
+		{/if}
+		{#if subActivities.length > 0}
+			<section class="group">
+				<h3>Sub-activities</h3>
+				<ul>
+					{#each subActivities as subActivity (subActivity.id)}
+						<li>
+							<a href={resolve(`/#${subActivity.id}`)}>{subActivity.title}</a>
+						</li>
+					{/each}
+				</ul>
 			</section>
 		{/if}
 		{#if activity.checklist.length > 0}
