@@ -1,0 +1,34 @@
+{
+	"title": "Christmas breakfast",
+	"category": "home",
+	"type": "narrowly-scheduled",
+	"date": "12-25",
+	"estimatedCostDollars": 0,
+	"participants": ["duey-schultzes"],
+	"advanceSteps": [
+		{ "title": "Buy bacon and / or sausage", "daysBefore": 4 },
+		{ "title": "Buy strawberries", "daysBefore": 4 },
+		{ "title": "Buy fresh orange juice", "daysBefore": 4 },
+		{ "title": "Prepare the cinnamon rolls", "daysBefore": 1 },
+		{
+			"title": "Set the table with fancy plates and sugar plum mugs",
+			"daysBefore": 0
+		},
+		{ "title": "Bake the cinnamon rolls", "daysBefore": 0 },
+		{ "title": "Cook bacon and / or sausage", "daysBefore": 0 },
+		{
+			"title": "Slice strawberries and sprinkle with sugar in order to leverage osmotic pressure",
+			"daysBefore": 0
+		}
+	],
+	"checklist": [
+		"Cinnamon rolls",
+		"Fresh squeezed orange juice",
+		"Sugar strawberries",
+		"Bacon and / or sausage",
+		"Coffee"
+	],
+	"traditionLevel": 5,
+	"phases": ["the-season"],
+	"timesOfDay": ["morning"]
+}
