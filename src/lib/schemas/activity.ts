@@ -33,6 +33,7 @@ export const activitySchema = z.strictObject({
 		)
 		.default([]),
 	checklist: z.array(z.string().min(1)).default([]),
+	subActivities: z.array(z.string().min(1)).default([]),
 	variants: z.array(variantSchema).default([]),
 	traditionLevel: z.int().min(MIN_TRADITION_LEVEL).max(MAX_TRADITION_LEVEL),
 	phases: z.array(phaseIdSchema),

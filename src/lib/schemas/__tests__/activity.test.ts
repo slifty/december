@@ -19,6 +19,7 @@ describe("activitySchema", () => {
 		const activity = activitySchema.parse(validActivity);
 		expect(activity.checklist).toEqual([]);
 		expect(activity.variants).toEqual([]);
+		expect(activity.subActivities).toEqual([]);
 		expect(activity.advanceSteps).toHaveLength(1);
 		expect(activity.type).toBe("flexible");
 	});

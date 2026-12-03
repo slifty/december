@@ -24,6 +24,7 @@ An `Activity` is something that someone wants to do. Here are the attributes tha
   - `description`: What has to get done, but with more words?
   - `daysBefore`: How many days before the activity does this have to get done?
 - `checklist`: Are there any sub-components of the activity that deserve to be tracked in isolation.
+- `subActivities`: Which other activities are part of this one?
 - `variants`: What are the different ways we could do this? Each one is a [variant](#variant).
 - `traditionLevel`: How important is this activity, on a scale of 0 to 5, in terms of desired routine frequency over a person's life.
 - `phases`: In which phase(s) of `december` would it be acceptable to hold this activity?
