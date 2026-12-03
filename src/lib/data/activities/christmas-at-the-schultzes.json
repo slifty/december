@@ -1,0 +1,27 @@
+{
+	"title": "Christmas at the Schultzes",
+	"description": "Stop by Nana and Grampy's house to spend some time and exchange gifts. Maybe there will even be Pink Salad...",
+	"category": "indoor",
+	"type": "narrowly-scheduled",
+	"date": "12-25",
+	"location": { "name": "Nana and Grampy's house" },
+	"estimatedCostDollars": 0,
+	"participants": ["duey-schultzes", "schultzes"],
+	"advanceSteps": [
+		{
+			"title": "Gather all the gifts to bring for Nana, Grampy, Paul, and Katie",
+			"daysBefore": 0
+		}
+	],
+	"checklist": [
+		"Give Paul the Star Wars Episode 1: The Phantom Menace official Motion Picture Soundtrack CD, which has just one track (Duel of the Fates). Or if Paul had it, receive it from him.",
+		"Receive the potato rock from Paul",
+		"Play crokinole",
+		"Exchange gifts",
+		"Sweet storybooks",
+		"Marzipan and licorice"
+	],
+	"traditionLevel": 5,
+	"phases": ["the-season"],
+	"timesOfDay": ["afternoon"]
+}
