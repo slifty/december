@@ -1,0 +1,21 @@
+{
+	"title": "Christmas morning",
+	"category": "home",
+	"type": "narrowly-scheduled",
+	"date": "12-25",
+	"durationMinutes": 240,
+	"estimatedCostDollars": 0,
+	"participants": ["duey-schultzes"],
+	"checklist": [
+		"Dad pretends to delay the start of the morning, claiming he has to shave / brush teeth / shower before we're able to go down stairs",
+		"Turn on the virtual yule log",
+		"Look for surprises from Santa",
+		"Eat a candy cane",
+		"Open stockings",
+		"Open all the presents!"
+	],
+	"subActivities": ["christmas-breakfast"],
+	"traditionLevel": 5,
+	"phases": ["the-season"],
+	"timesOfDay": ["morning"]
+}
