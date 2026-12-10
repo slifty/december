@@ -1,0 +1,17 @@
+{
+	"title": "Making wish lists",
+	"description": "People seem to like guidance.",
+	"category": "home",
+	"estimatedCostDollars": 0,
+	"participants": ["duey-schultzes"],
+	"checklist": [
+		"Ida's wish list",
+		"Emmie's wish list",
+		"Orla's wish list",
+		"Lyla's wish list",
+		"Dan's wish list"
+	],
+	"traditionLevel": 5,
+	"phases": ["preparation"],
+	"sweetSpot": { "relativeTo": "12-25", "fromDays": -25, "toDays": -22 }
+}
