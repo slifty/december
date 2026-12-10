@@ -1,0 +1,21 @@
+{
+	"title": "Walking the Winter Woodland Walk",
+	"description": "Wander around High School Park during their winter woodland walk, then check out Downtown Elkins Park for free hot cocoa.",
+	"category": "outdoor",
+	"location": {
+		"name": "High School Park",
+		"address": "Montgomery Ave & High School Rd, Elkins Park, PA 19027",
+		"url": "https://fhsp.org"
+	},
+	"durationMinutes": 60,
+	"participants": ["duey-schultzes"],
+	"advanceSteps": [
+		{
+			"title": "Look up this year's dates on the Cheltenham Township calendar",
+			"daysBefore": 14
+		}
+	],
+	"traditionLevel": 1,
+	"phases": ["growing-anticipation"],
+	"timesOfDay": ["evening"]
+}
