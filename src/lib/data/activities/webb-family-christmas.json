@@ -1,0 +1,22 @@
+{
+	"title": "Webb Family Christmas",
+	"category": "indoor",
+	"type": "narrowly-scheduled",
+	"date": "12-25",
+	"estimatedCostDollars": 0,
+	"participants": ["duey-schultzes", "webbs", "webb-dueys", "duey-darraghs"],
+	"advanceSteps": [
+		{ "title": "Send wish list for Secret Santa", "daysBefore": 25 },
+		{ "title": "Buy gift for Secret Santa", "daysBefore": 10 },
+		{ "title": "Bake cookies to bring", "daysBefore": 3 }
+	],
+	"checklist": ["Secret Santa", "Kids gift exchange", "Eat ham"],
+	"variants": [
+		{ "name": "At Andra's", "location": { "name": "Andra's house" } },
+		{ "name": "At Deena's", "location": { "name": "Deena's house" } },
+		{ "name": "At Tara's", "location": { "name": "Tara's house" } }
+	],
+	"traditionLevel": 5,
+	"phases": ["the-season"],
+	"timesOfDay": ["afternoon", "evening"]
+}
