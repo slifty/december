@@ -10,7 +10,8 @@
 	"durationMinutes": 120,
 	"participants": ["duey-schultzes", "duey-darraghs", "webb-dueys"],
 	"advanceSteps": [
-		{ "title": "Make hot chocolate and put it in thermoses", "daysBefore": 0 }
+		{ "title": "Make hot chocolate and put it in thermoses", "daysBefore": 0 },
+		{ "title": "Bundle up Lyla so she isn't too cold", "daysBefore": 0 }
 	],
 	"variants": [
 		{
@@ -22,7 +23,7 @@
 		},
 		{
 			"name": "Nighttime Express",
-			"description": "The railway lit up after dark on select evenings, with timed tickets bought in advance.",
+			"description": "The railway lit up after dark on select evenings, with timed tickets bought in advance. WARNING: colder than during the day.",
 			"estimatedCostDollars": 80,
 			"estimatedMemberCostDollars": 64,
 			"timesOfDay": ["evening"]
