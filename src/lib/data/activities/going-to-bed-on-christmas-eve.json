@@ -1,0 +1,20 @@
+{
+	"title": "Going to bed on Christmas Eve",
+	"category": "home",
+	"type": "narrowly-scheduled",
+	"date": "12-24",
+	"estimatedCostDollars": 0,
+	"participants": ["duey-schultzes"],
+	"advanceSteps": [{ "title": "Clean up the living room", "daysBefore": 0 }],
+	"checklist": [
+		"Dramatic reading of The Night Before Christmas",
+		"Put on the Christmas PJs",
+		"Spinning angel candles",
+		"Leave out cookies and milk for Santa",
+		"Leave out carrots for the reindeer"
+	],
+	"subActivities": ["christmas-pjs"],
+	"traditionLevel": 5,
+	"phases": ["the-season"],
+	"timesOfDay": ["evening"]
+}
