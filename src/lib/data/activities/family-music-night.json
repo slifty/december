@@ -19,6 +19,16 @@
 		"Paul on flute",
 		"Umama on interpretive dance"
 	],
+	"variants": [
+		{
+			"name": "At the Parke Schultzes'",
+			"location": { "name": "Nana and Grampy's house" }
+		},
+		{
+			"name": "At the Webb Dueys'",
+			"location": { "name": "Grammy and Grampa's house" }
+		}
+	],
 	"traditionLevel": 4,
 	"phases": ["growing-anticipation", "the-season"],
 	"sweetSpot": { "relativeTo": "12-25", "fromDays": -10, "toDays": -1 },
