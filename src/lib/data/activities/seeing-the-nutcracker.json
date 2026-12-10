@@ -8,7 +8,7 @@
 		"url": "https://philadelphiaballet.org"
 	},
 	"durationMinutes": 120,
-	"participants": ["duey-schultzes", "schultzes"],
+	"participants": ["duey-schultzes", "parke-schultzes"],
 	"advanceSteps": [
 		{ "title": "Buy tickets", "daysBefore": 21 },
 		{ "title": "Obtain Life Savers", "daysBefore": 7 },

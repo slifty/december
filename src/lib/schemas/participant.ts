@@ -4,7 +4,7 @@ export const participantSchema = z.enum([
 	"duey-schultzes",
 	"webb-dueys",
 	"webbs",
-	"schultzes",
+	"parke-schultzes",
 	"duey-darraghs",
 ]);
 

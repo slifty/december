@@ -3,7 +3,7 @@
 	"description": "Get together and play festive music with our various instrumental skills. Wow. So talented.",
 	"category": "indoor",
 	"durationMinutes": 120,
-	"participants": ["webb-dueys", "duey-schultzes", "schultzes"],
+	"participants": ["webb-dueys", "duey-schultzes", "parke-schultzes"],
 	"checklist": [
 		"Corin on guitar",
 		"Dan on electric bass",
@@ -18,6 +18,16 @@
 		"Orla on maracas",
 		"Paul on flute",
 		"Umama on interpretive dance"
+	],
+	"variants": [
+		{
+			"name": "At the Parke Schultzes'",
+			"location": { "name": "Nana and Grampy's house" }
+		},
+		{
+			"name": "At the Webb Dueys'",
+			"location": { "name": "Grammy and Grampa's house" }
+		}
 	],
 	"traditionLevel": 4,
 	"phases": ["growing-anticipation", "the-season"],

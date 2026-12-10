@@ -1,12 +1,12 @@
 {
-	"title": "Christmas at the Schultzes",
+	"title": "Christmas at the Parke Schultzes",
 	"description": "Stop by Nana and Grampy's house to spend some time and exchange gifts. Maybe there will even be Pink Salad...",
 	"category": "indoor",
 	"type": "narrowly-scheduled",
 	"date": "12-25",
 	"location": { "name": "Nana and Grampy's house" },
 	"estimatedCostDollars": 0,
-	"participants": ["duey-schultzes", "schultzes"],
+	"participants": ["duey-schultzes", "parke-schultzes"],
 	"advanceSteps": [
 		{
 			"title": "Gather all the gifts to bring for Nana, Grampy, Paul, and Katie",
