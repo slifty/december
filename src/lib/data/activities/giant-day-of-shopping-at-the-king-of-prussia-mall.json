@@ -1,0 +1,24 @@
+{
+	"title": "Giant day of shopping at the King of Prussia mall",
+	"description": "This mall is ridiculous. It takes all day; it's honestly a feat of strength.",
+	"category": "indoor",
+	"location": {
+		"name": "King of Prussia Mall",
+		"address": "160 N Gulph Rd, King of Prussia, PA 19406",
+		"url": "https://www.simon.com/mall/king-of-prussia"
+	},
+	"durationMinutes": 360,
+	"estimatedCostDollars": 0,
+	"participants": ["duey-schultzes"],
+	"checklist": [
+		"Korean fried chicken at the food court",
+		"See if Anthropologie still has holiday plates",
+		"Lindt store",
+		"LEGO store",
+		"Walk past all the rich people stores",
+		"Don't buy ridiculously overpriced things from vendors in the middle"
+	],
+	"traditionLevel": 4,
+	"phases": ["growing-anticipation", "the-season"],
+	"sweetSpot": { "relativeTo": "12-25", "fromDays": -15, "toDays": -3 }
+}
