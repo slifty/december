@@ -1,0 +1,21 @@
+{
+	"title": "Epic Present Wrapping Marathon",
+	"description": "Dad is unable to do things over time, and so what happens is he starts wrapping ALL presents after bed the night before Christmas and stays up until 3 in the morning.",
+	"category": "home",
+	"type": "narrowly-scheduled",
+	"date": "12-24",
+	"durationMinutes": 480,
+	"estimatedCostDollars": 0,
+	"participants": ["duey-schultzes"],
+	"checklist": [
+		"Look for scissors and tape",
+		"Pray there is enough wrapping paper",
+		"Turn on a sitcom from young adulthood",
+		"Wrap some presents",
+		"Sit in paralysis",
+		"Finish wrapping more presents"
+	],
+	"traditionLevel": 5,
+	"phases": ["the-season"],
+	"timesOfDay": ["after-bedtime"]
+}
