@@ -12,8 +12,8 @@
 		formatShortMonthDay,
 		hasCost,
 	} from "../format.ts";
-	import { MAX_TRADITION_LEVEL } from "../schemas/activity.ts";
 	import { PHASES } from "../schemas/phase.ts";
+	import { MAX_TRADITION_LEVEL } from "../schemas/tradition-level.ts";
 	import type { ResolvedPathname } from "$app/types";
 	import type { ListedActivity } from "../data/activities.ts";
 	import type { Activity } from "../schemas/activity.ts";

@@ -44,6 +44,19 @@ One way to do an [activity](#activity) that can be done more than one way, such 
 - `sweetSpot`: What's the ideal proximity to a particular date when we do it this way? A [sweet spot](#sweet-spot).
 - `timesOfDay`: When in the day can we do it this way? One or more [times of day](#time-of-day).
 
+## [Watchable](../src/lib/schemas/watchable.ts)
+
+Something that we would, you know, like, watch. Duh.
+
+- `title`: The title
+- `description`: A description
+- `releaseYear`: The year it was released
+- `durationMinutes`: The duration in minutes
+- `traditionLevel`: How important is it, on a scale of 0 to 5, that we watch this every year?
+- `phases`: In which phase(s) of `december` would it be acceptable to watch this?
+- `sweetSpot`: What's the ideal proximity to a particular date? A [sweet spot](#sweet-spot).
+- `timesOfDay`: When in the day can we watch it? One or more [times of day](#time-of-day).
+
 ## [Shopping Location](../src/lib/schemas/shopping-location.ts)
 
 We do be buying things. A shopping location is a [location](#location) with one more attribute:

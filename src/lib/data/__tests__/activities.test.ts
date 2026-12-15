@@ -1,10 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { activitySchema } from "../../schemas/activity.ts";
-import {
-	ACTIVITIES,
-	activityIdFromPath,
-	findSubActivities,
-} from "../activities.ts";
+import { ACTIVITIES, findSubActivities } from "../activities.ts";
 import type { ListedActivity } from "../activities.ts";
 
 const testActivity = (
@@ -25,14 +21,6 @@ const testActivity = (
 describe("ACTIVITIES", () => {
 	it("loads the activity files", () => {
 		expect(ACTIVITIES.length).toBeGreaterThan(0);
-	});
-});
-
-describe("activityIdFromPath", () => {
-	it("uses the file name without its extension", () => {
-		expect(activityIdFromPath("./activities/test-activity.json")).toBe(
-			"test-activity",
-		);
 	});
 });
 

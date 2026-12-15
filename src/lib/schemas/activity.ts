@@ -7,10 +7,8 @@ import { participantSchema } from "./participant.ts";
 import { phaseIdSchema } from "./phase.ts";
 import { sweetSpotSchema } from "./sweet-spot.ts";
 import { timeOfDaySchema } from "./time-of-day.ts";
+import { traditionLevelSchema } from "./tradition-level.ts";
 import { variantSchema } from "./variant.ts";
-
-const MIN_TRADITION_LEVEL = 0;
-export const MAX_TRADITION_LEVEL = 5;
 
 export const activitySchema = z.strictObject({
 	title: z.string().min(1),
@@ -35,7 +33,7 @@ export const activitySchema = z.strictObject({
 	checklist: z.array(z.string().min(1)).default([]),
 	subActivities: z.array(z.string().min(1)).default([]),
 	variants: z.array(variantSchema).default([]),
-	traditionLevel: z.int().min(MIN_TRADITION_LEVEL).max(MAX_TRADITION_LEVEL),
+	traditionLevel: traditionLevelSchema,
 	phases: z.array(phaseIdSchema),
 	sweetSpot: sweetSpotSchema.optional(),
 	timesOfDay: z.array(timeOfDaySchema).min(1).optional(),
