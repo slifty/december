@@ -1,0 +1,8 @@
+{
+	"title": "The Snowman",
+	"releaseYear": 1982,
+	"durationMinutes": 26,
+	"traditionLevel": 4,
+	"phases": ["the-season", "new-year"],
+	"sweetSpot": { "relativeTo": "12-25", "fromDays": 1, "toDays": 9 }
+}
