@@ -1,0 +1,8 @@
+{
+	"title": "Love Actually",
+	"releaseYear": 2003,
+	"durationMinutes": 135,
+	"traditionLevel": 2,
+	"phases": ["growing-anticipation", "the-season"],
+	"timesOfDay": ["after-bedtime"]
+}

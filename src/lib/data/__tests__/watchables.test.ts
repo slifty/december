@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { watchableSchema } from "../../schemas/watchable.ts";
-import { sortWatchables } from "../watchables.ts";
+import { WATCHABLES, sortWatchables } from "../watchables.ts";
 import type { ListedWatchable } from "../watchables.ts";
 
 const testWatchable = (
@@ -13,6 +13,12 @@ const testWatchable = (
 		phases: ["the-season"],
 	}),
 	id,
+});
+
+describe("WATCHABLES", () => {
+	it("loads the watchable files", () => {
+		expect(WATCHABLES.length).toBeGreaterThan(0);
+	});
 });
 
 describe("sortWatchables", () => {
