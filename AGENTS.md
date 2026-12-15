@@ -81,7 +81,7 @@ or changes purpose.
 
 - **Files, not a database.** Data is JSON in the repository, validated by the
   schemas at build time.
-- **File names are ids.** An activity's file name, without `.json`, is its id
+- **File names are ids.** An entry's file name, without `.json`, is its id
   and the fragment that links to it on the site, so renaming a file breaks
   links to it.
 - **Describe the activity, not one year of it.** The same data works year

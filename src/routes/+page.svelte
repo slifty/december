@@ -1,7 +1,9 @@
 <script lang="ts">
 	import ActivityCard from "#lib/components/ActivityCard.svelte";
 	import Snow from "#lib/components/Snow.svelte";
+	import WatchableList from "#lib/components/WatchableList.svelte";
 	import { ACTIVITIES, findSubActivities } from "#lib/data/activities.ts";
+	import { WATCHABLES } from "#lib/data/watchables.ts";
 	import { sortByTimeline } from "#lib/timeline.ts";
 
 	const activities = sortByTimeline(ACTIVITIES);
@@ -21,5 +23,10 @@
 		subActivities={findSubActivities(activity, ACTIVITIES)}
 	/>
 {/each}
+
+{#if WATCHABLES.length > 0}
+	<h2>Watchables</h2>
+	<WatchableList watchables={WATCHABLES} />
+{/if}
 
 <Snow />
