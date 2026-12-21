@@ -1,0 +1,21 @@
+{
+	"title": "Tuba caroling at the Kimmel Center",
+	"description": "Listen to an unimaginable number of tubas elegantly perform a range of holiday songs in the lobby of the Kimmel Center.",
+	"category": "indoor",
+	"type": "narrowly-scheduled",
+	"location": {
+		"name": "Kimmel Center",
+		"address": "300 S Broad St, Philadelphia, PA 19102",
+		"url": "https://www.ensembleartsphilly.org"
+	},
+	"durationMinutes": 90,
+	"estimatedCostDollars": 0,
+	"participants": ["duey-schultzes", "webb-dueys", "parke-schultzes"],
+	"advanceSteps": [
+		{ "title": "Look up when the performance is", "daysBefore": 30 }
+	],
+	"traditionLevel": 3,
+	"phases": ["growing-anticipation", "the-season"],
+	"sweetSpot": { "relativeTo": "12-25", "fromDays": -14, "toDays": -1 },
+	"timesOfDay": ["afternoon", "evening"]
+}
